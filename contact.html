@@ -39,4 +39,29 @@
     </div>
     <div class="card" style="grid-column:span 7;">
       <h3>Message Me</h3>
-      
+      <!-- Accessible form that captures input and redirects back Home -->
+      <form id="contactForm" aria-describedby="contactHelp">
+        <div class="form-grid">
+          <div><label for="firstName">First Name</label><input id="firstName" name="firstName" class="input" required placeholder="Ada"></div>
+          <div><label for="lastName">Last Name</label><input id="lastName" name="lastName" class="input" required placeholder="Lovelace"></div>
+          <div><label for="contactNumber">Contact Number</label><input id="contactNumber" name="contactNumber" class="input" placeholder="+1 234 567 8901"></div>
+          <div><label for="emailAddress">Email Address</label><input type="email" id="emailAddress" name="emailAddress" class="input" required placeholder="you@example.com"></div>
+          <div class="span-2"><label for="message">Message</label><textarea id="message" name="message" class="input" rows="5" required placeholder="Tell me a bit about your project..."></textarea></div>
+        </div>
+        <p id="contactHelp" class="mt-2">The form stores your message locally and sends you back to the Home page with a success banner.</p>
+        <button class="btn mt-4" type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-cols">
+    <div>© 2025 Cem Besli. All rights reserved.</div>
+    <div><span class="badge">Available for internships</span></div>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
